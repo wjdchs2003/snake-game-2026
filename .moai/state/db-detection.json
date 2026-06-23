@@ -1,0 +1,8 @@
+{
+  "detected": false,
+  "matched_keywords": [],
+  "source_files": [],
+  "scanned_at": "2026-06-23T00:00:00Z",
+  "tech_md_hash": "excluded-in-non-goals",
+  "note": "DB keywords found only in excluded-technologies section of tech.md. Pure client-side project."
+}

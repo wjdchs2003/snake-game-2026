@@ -1,0 +1,30 @@
+/* 기본 리셋 및 다크 테마 스타일 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #030712;
+  color: #f9fafb;
+}
+
+#root {
+  height: 100%;
+}
+
+/* 게임 캔버스 포커스 스타일 */
+canvas:focus {
+  outline: 2px solid #4ade80;
+}
+
+/* 버튼 기본 스타일 초기화 */
+button {
+  cursor: pointer;
+}
